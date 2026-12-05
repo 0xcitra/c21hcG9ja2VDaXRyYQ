@@ -12,49 +12,55 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Citra =====
-[1]Citra       |02:54:55 | 04-12-2026| login OK @citrakrm | score=4020 rank=1532
-[1]Citra       |02:54:55 | 04-12-2026| serverTime=2026-12-04T02:54:55.000Z local=2026-12-04T02:54:55.371Z
+[1]Citra       |10:18:31 | 05-12-2026| login OK @citrakrm | score=4100 rank=1468
+[1]Citra       |10:18:31 | 05-12-2026| serverTime=2026-12-05T10:18:30.000Z local=2026-12-05T10:18:31.001Z
 --> [1]Citra menjalankan: Claim Daily
-[1]Citra       |02:54:56 | 04-12-2026| daily: OK +10 poin score=4030
---> [1]Citra menjalankan: Auto All Tasks (7 pending)
-[1]Citra       |02:54:58 | 04-12-2026| [1/7] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/citrakrm/status/2128683841702736507
-[1]Citra       |02:54:58 | 04-12-2026| delay 10s...
-[1]Citra       |02:55:09 | 04-12-2026| [2/7] 3379893a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/citrakrm/status/2128684027691662246
-[1]Citra       |02:55:09 | 04-12-2026| delay 10s...
-[1]Citra       |02:55:21 | 04-12-2026| [3/7] 02cbdcdb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/citrakrm/status/2128684293446865828
-[1]Citra       |02:55:21 | 04-12-2026| delay 10s...
-[1]Citra       |02:55:32 | 04-12-2026| [4/7] ed86e1df (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/citrakrm/status/2128684211520892559
-[1]Citra       |02:55:32 | 04-12-2026| delay 10s...
-[1]Citra       |02:55:44 | 04-12-2026| [5/7] 8e6c8efc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/citrakrm/status/2128684125693469817
-[1]Citra       |02:55:44 | 04-12-2026| delay 10s...
-[1]Citra       |02:55:55 | 04-12-2026| [6/7] 07cfe51e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/citrakrm/status/2128684153808827995
-[1]Citra       |02:55:55 | 04-12-2026| delay 10s...
-[1]Citra       |02:56:07 | 04-12-2026| [7/7] 6b5a5fa1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212867778023389 | proof=https://x.com/citrakrm/status/2128684194056332179
-[1]Citra       |02:56:07 | 04-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Citra       |02:56:08 | 04-12-2026| [1/1] 56271ee2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"56271ee2-6520-408f-b3ee-921c3d14de68","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128677780233896 | proof=https://x.com/citrakrm/status/2128684371863913796
+[1]Citra       |10:18:32 | 05-12-2026| daily: OK +10 poin score=4110
+--> [1]Citra menjalankan: Auto All Tasks (11 pending)
+[1]Citra       |10:18:33 | 05-12-2026| [1/11] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129157986112707432
+[1]Citra       |10:18:33 | 05-12-2026| delay 10s...
+[1]Citra       |10:18:45 | 05-12-2026| [2/11] 3f921100 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158126709312916
+[1]Citra       |10:18:45 | 05-12-2026| delay 10s...
+[1]Citra       |10:18:56 | 05-12-2026| [3/11] b806019c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158232412064674
+[1]Citra       |10:18:56 | 05-12-2026| delay 10s...
+[1]Citra       |10:19:07 | 05-12-2026| [4/11] 6336439d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158275251920163
+[1]Citra       |10:19:07 | 05-12-2026| delay 10s...
+[1]Citra       |10:19:19 | 05-12-2026| [5/11] fbed8b9e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158156010573647
+[1]Citra       |10:19:19 | 05-12-2026| delay 10s...
+[1]Citra       |10:19:30 | 05-12-2026| [6/11] bd9297c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158136257335415
+[1]Citra       |10:19:30 | 05-12-2026| delay 10s...
+[1]Citra       |10:19:41 | 05-12-2026| [7/11] 46c286f4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158355724821415
+[1]Citra       |10:19:41 | 05-12-2026| delay 10s...
+[1]Citra       |10:19:53 | 05-12-2026| [8/11] 6f902677 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158256319944848
+[1]Citra       |10:19:53 | 05-12-2026| delay 10s...
+[1]Citra       |10:20:04 | 05-12-2026| [9/11] 8d90e373 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158442086305655
+[1]Citra       |10:20:04 | 05-12-2026| delay 10s...
+[1]Citra       |10:20:15 | 05-12-2026| [10/11] 70790657 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158418204164364
+[1]Citra       |10:20:15 | 05-12-2026| delay 10s...
+[1]Citra       |10:20:26 | 05-12-2026| [11/11] 1239d05e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212915735401297 | proof=https://x.com/citrakrm/status/2129158427496129679
+[1]Citra       |10:20:26 | 05-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Citra       |10:20:27 | 05-12-2026| [1/1] e0a9bf49 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e0a9bf49-1604-4833-a6af-586a59bf91e0","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2129157354012979 | proof=https://x.com/citrakrm/status/2129158596660632751
 --> [1]Citra menjalankan: Watch Anime
-[1]Citra       |02:56:08 | 04-12-2026| watch: semua video sudah completed
+[1]Citra       |10:20:28 | 05-12-2026| watch: semua video sudah completed
 --> [1]Citra menjalankan: Read Article
-[1]Citra       |02:56:09 | 04-12-2026| news: 35/38 artikel selesai dibaca
-[1]Citra       |02:56:10 | 04-12-2026| mint eligibility: {"userId":"1776354422957932544","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@citrakarimaa","status":"submitted","revision":"2b58a9e2-6412-4b36-8d07-7e1f5cf13
-[1]Citra       |02:56:16 | 04-12-2026| news [1/3] oshi-claim-how-to-2026-12: OK completed=36
-[1]Citra       |02:56:24 | 04-12-2026| news [2/3] oshi-cashtag-on-x-2026-12: OK completed=37
-[1]Citra       |02:56:32 | 04-12-2026| news [3/3] oshi-cashback-swap-2026-12: OK completed=38
+[1]Citra       |10:20:29 | 05-12-2026| news: 38/38 artikel selesai dibaca
+[1]Citra       |10:20:30 | 05-12-2026| mint eligibility: {"userId":"1776354422957932544","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@citrakarimaa","status":"submitted","revision":"2b58a9e2-6412-4b36-8d07-7e1f5cf13
+[1]Citra       |10:20:30 | 05-12-2026| news: semua artikel sudah dibaca
 --> [1]Citra menjalankan: Quiz Anime
 --> [1]Citra menjalankan: Music Missions (realtime, bisa lama!)
-[1]Citra       |02:56:36 | 04-12-2026| music: kedua misi sudah tercapai, stop
-[1]Citra       |02:56:36 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Citra       |02:56:36 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Citra       |02:56:36 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Citra       |10:20:31 | 05-12-2026| music: kedua misi sudah tercapai, stop
+[1]Citra       |10:20:31 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Citra       |10:20:31 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Citra       |10:20:31 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Citra menjalankan: Claim Missions
-[1]Citra       |02:56:36 | 04-12-2026| mission music-listens-10: sudah diklaim
-[1]Citra       |02:56:36 | 04-12-2026| mission music-minutes-30: sudah diklaim
-[1]Citra       |02:56:36 | 04-12-2026| mission anime-completed-3: sudah diklaim
+[1]Citra       |10:20:31 | 05-12-2026| mission music-listens-10: sudah diklaim
+[1]Citra       |10:20:31 | 05-12-2026| mission music-minutes-30: sudah diklaim
+[1]Citra       |10:20:31 | 05-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Citra menjalankan: Check Eligibility
 
 --- eligibility [1]Citra ---
-  @citrakrm | score=4020 rank=1532
-  tasks    [#############-------] 12/19
+  @citrakrm | score=4100 rank=1468
+  tasks    [######--------------] 5/16
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -65,17 +71,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Citra menjalankan: Read Manga
-[1]Citra       |02:56:39 | 04-12-2026| manga: 0/13 chapter belum completed
+[1]Citra       |10:20:33 | 05-12-2026| manga: 0/13 chapter belum completed
 --> [1]Citra menjalankan: Get Gift
-[1]Citra       |02:56:41 | 04-12-2026| gift: 3/12 belum diterima
-[1]Citra       |02:56:41 | 04-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Citra       |02:56:44 | 04-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Citra       |02:56:46 | 04-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Citra       |10:20:35 | 05-12-2026| gift: 3/12 belum diterima
+[1]Citra       |10:20:35 | 05-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Citra       |10:20:38 | 05-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Citra       |10:20:40 | 05-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Citra menjalankan: Setup Profile
-[1]Citra       |02:56:49 | 04-12-2026| profile: bio="https://x.com/citrakrm" fav=kagura rewardAt=1791708511
-[1]Citra       |02:56:49 | 04-12-2026| profile: bonus sudah diklaim, skip
+[1]Citra       |10:20:43 | 05-12-2026| profile: bio="https://x.com/citrakrm" fav=kagura rewardAt=1791708511
+[1]Citra       |10:20:43 | 05-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Citra menjalankan: Bind Wallet
-[1]Citra       |02:56:49 | 04-12-2026| wallet: sudah terikat 2urPbzjXVu... (solana)
+[1]Citra       |10:20:43 | 05-12-2026| wallet: sudah terikat 2urPbzjXVu... (solana)
 
 == RINGKASAN ==
-- Citra: daily=claimed | tasks OK 8/8 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 3 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Citra: daily=claimed | tasks OK 12/12 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
